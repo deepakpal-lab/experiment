@@ -7,19 +7,17 @@
 }
 
 body {
-    /* background-color: antiquewhite; */
     display: flex;
     justify-content: center;
     padding: 30px 15px;
 }
 
-/* Outer frame (sirf ek baar use hua hai) */
 .container {
     width: 100%;
     max-width: 1100px;
     padding: 25px;
-    border: 1.5px solid #222222;
-    background-color: #f7f7f7;
+    border: 1.5px solid black;
+    background-color: white;
 }
 
 h2 {
@@ -27,19 +25,17 @@ h2 {
     font-size: 20px;
     font-weight: bold;
     margin-bottom: 25px;
-    color: #111111;
+    color: black;
 }
 
-/* CSS Grid: Desktop par 4 columns */
 .product-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
 }
 
-/* Product card */
 .product-card {
-    background-color: #ffffff;
+    background-color: white;
     padding: 20px 15px;
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
@@ -49,7 +45,6 @@ h2 {
     align-items: center;
 }
 
-/* Image: sabki height same rahegi */
 .img {
     width: 100%;
     height: 80px;
@@ -60,13 +55,12 @@ h2 {
 .product-card h4 {
     font-size: 15px;
     font-weight: bold;
-    color: #000000;
+    color: black;
     margin-bottom: 8px;
 }
 
 .desc {
     font-size: 11px;
-    color: #666666;
     line-height: 1.4;
     margin-bottom: 8px;
 }
@@ -74,10 +68,8 @@ h2 {
 .price {
     font-size: 13px;
     font-weight: bold;
-    color: #222222;
+    color: rgb(34, 212, 34);
 }
-
-/* ===== Media Queries (Breakpoints) ===== */
 
 /* Tablet: 600px se 1024px -> 2 columns */
 @media (max-width: 1024px) {
