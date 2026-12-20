@@ -2,7 +2,6 @@
     box-sizing: border-box;
     margin: 0%;
     padding: 0%;
-    font-family: ;
 }
 body {
   min-height: 100vh;
@@ -40,7 +39,6 @@ body {
 }
 .details {
   font-size: 15px;
-  color: #6d0f0f;
   margin: 2px 0;
 }
 .logo {
