@@ -4,28 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Experiment 10</title>
-    <link rel="stylesheet" href="./Experiment10.css">
+    <link rel="stylesheet" href="Experiment10.css">
 </head>
 <body>
-    <div class="navbar">
+
+    <nav class="navbar">
         <div class="shop">ShopEase</div>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="hamburger">
+            <span class="icon-open">&#9776;</span>
+            <span class="icon-close">&#10005;</span>
+        </label>
         <div class="menu">
-            <label for="menu-toggle" class="hamburger">
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <a>Home</a>
-            <a>Products</a>
-            <a>Categories</a>
-            <a>Deals</a>
-            <a>Contact</a>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
         </div>
         <div class="help">
-            <a>Cart</a>
-            <a>Login</a>
-
+            <a href="#">Cart </a>
+            <a href="#">Login</a>
         </div>
-    </div>
-<h3>Wellcome to ShopEase!</h3>
-<p>Your one-stop destination for all shoping needs.</p>
+    </nav>
+    <h3>Welcome to ShopEase!</h3>
+    <p>Your one-stop destination for all shopping needs.</p>
 </body>
 </html>
